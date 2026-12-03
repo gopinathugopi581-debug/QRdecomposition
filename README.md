@@ -83,7 +83,14 @@ QR_Decomposition(a)
 
 
 ## Output
-<img width="1230" height="712" alt="image" src="https://github.com/user-attachments/assets/cbc3c36b-b7dc-422d-bac8-d8958909496c" />
+Name:Gopinath n
+
+Ref no:26007691
+<img width="1427" height="842" alt="Screenshot 2026-12-03 214409" src="https://github.com/user-attachments/assets/514695cc-37e8-4934-9245-f0e06152ac91" />
+<img width="1447" height="838" alt="Screenshot 2026-12-03 214439" src="https://github.com/user-attachments/assets/684692a3-516b-48b3-a367-5cd2ab2649e7" />
+
+<img width="1225" height="418" alt="image" src="https://github.com/user-attachments/assets/d3ebe8b1-472b-4de5-a6fa-9b27e7a0f5f8" />
+
 
 
 ## Result
